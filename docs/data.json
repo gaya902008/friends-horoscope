@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T18:59+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:13+00:00",
   "model": "Helsinki-NLP/opus-mt-en-he",
   "cards": [
     {
@@ -11,8 +11,8 @@
       "friends": [
         "Hagar"
       ],
-      "text_en": "Things are likely to be pretty quiet for Aquarius today, which could be a welcome change of pace. You may find yourself with some extra time to focus on your own thoughts and interests. Use this opportunity to catch up on any projects or hobbies that you've been putting off. It's also a good day to take care of any routine tasks or errands that need attention. Overall, it should be a calm and productive day.",
-      "text_he": "דברים עשויים להיות די שקטים לאקווריום היום, אשר יכול להיות שינוי מבורך של קצב. אולי תמצא את עצמך עם זמן נוסף להתמקד במחשבות ובאינטרסים שלך. נצל את ההזדמנות הזאת כדי להתעדכן בכל פרויקטים או תחביבים שאתה כבר דוחה. זה גם יום טוב לטפל בכל משימות שגרתיות או סידורים שזקוקים לתשומת לב. בסך הכל, זה צריך להיות יום רגוע ופורה."
+      "text_en": "Things may feel a bit uncertain today, but that's okay. You're likely to be thinking about the future and what you want to achieve. It's a good time to reflect on your goals and consider what steps you need to take to get there. You might need to be patient and wait for the right moment to make your move. Overall, it's a day to focus on your long-term plans and think carefully about what you want to do next.",
+      "text_he": "דברים אולי מרגישים קצת לא בטוחים היום, אבל זה בסדר. סביר להניח שאתה חושב על העתיד ועל מה שאתה רוצה להשיג. זהו זמן טוב להרהר במטרותיך ולשקול אילו צעדים עליך לנקוט כדי להגיע לשם. אולי תצטרך להיות סבלני ולחכות לרגע הנכון כדי לעשות את הצעד שלך. בסך הכל, זה יום להתמקד בתוכניות לטווח הארוך שלך ולחשוב בזהירות על מה שאתה רוצה לעשות הלאה."
     },
     {
       "sign": "taurus",
@@ -23,8 +23,8 @@
         "Nofar",
         "Topaz"
       ],
-      "text_en": "People around you may be moving quickly, but you're likely to be taking your time today. You're focused on getting things right and aren't interested in rushing through anything. This approach can help you avoid mistakes and make progress on important tasks. Your patience and attention to detail are assets, so keep using them to your advantage. You may need to remind others to slow down and consider the long-term effects of their actions.",
-      "text_he": "אנשים סביבך עשויים להיות נעים במהירות, אבל אתה צפוי לקחת את הזמן שלך היום. אתה מתמקד בלעשות את הדברים כמו שצריך, ואתה לא מעוניין למהר לעבור על שום דבר. גישה זו יכולה לעזור לך להימנע מטעויות ולהתקדם במשימות חשובות. הסבלנות והתשומת הלב שלך לפרטים הם נכסים, אז תמשיך להשתמש בהם לטובתך. אולי אתה צריך להזכיר לאחרים להאט ולשקול את ההשפעות לטווח הארוך של מעשיהם."
+      "text_en": "Taurus, today is a good day to focus on your work and responsibilities. You may need to put in some extra effort to get everything done, but it will be worth it in the end. Your attention to detail and practical approach will help you make progress on your goals. You might also receive some recognition or praise from others for your hard work, which can be a nice motivator. Overall, it's a solid day to get things done and feel a sense of accomplishment.",
+      "text_he": "מזל שור, היום הוא יום טוב להתמקד בעבודה ובאחריות שלך. אולי תצטרך להשקיע מאמץ נוסף כדי לסיים את הכל, אבל זה יהיה שווה את זה בסופו של דבר. תשומת לבך לפרטים ולגישה מעשית תסייע לך להתקדם במטרותיך. אולי גם תזכה להכרה או לשבח מצד אחרים על עבודתך הקשה, דבר שיכול להיות מניע טוב. בסך הכל, זה יום מוצק לעשות דברים ולהרגיש תחושה של הישג."
     },
     {
       "sign": "gemini",
@@ -34,8 +34,8 @@
       "friends": [
         "Tal"
       ],
-      "text_en": "For Geminis, today is a good day to focus on communication and social connections. You may find yourself in a lot of conversations, some of which could lead to new opportunities or insights. It's a good idea to listen carefully to what others are saying, as you might pick up on some useful information. Your curiosity and adaptability will serve you well in navigating the day's events. Overall, it should be a busy but engaging day.",
-      "text_he": "עבור מזל תאומים, היום הוא יום טוב להתמקד בתקשורת ובקשרים חברתיים. ייתכן שתמצא את עצמך בהרבה שיחות, שחלקן יובילו להזדמנויות חדשות או לתובנות חדשות. זה רעיון טוב להקשיב היטב למה שאחרים אומרים, כפי שאתם יכולים לקלוט מידע מועיל. סקרנותך והסתגלותך ישרתו אותך היטב בניווט אירועי היום. בסך הכל, זה צריך להיות יום עמוס אך מרתק."
+      "text_en": "Geminis may find themselves in a situation where they have to choose between two options, and it's not going to be an easy decision. They'll need to weigh the pros and cons of each choice and think about what's best for them in the long run. It's possible that they'll be influenced by the opinions of others, but ultimately the decision is theirs to make. Taking some time to reflect on their own thoughts and feelings will help them make a choice they can live with. This decision may have a bigger impact than they realize, so it's worth taking the time to get it right.",
+      "text_he": "תאומים עלולים למצוא את עצמם במצב שבו הם צריכים לבחור בין שתי אפשרויות, וזה לא הולך להיות החלטה קלה. הם יצטרכו לשקול את היתרונות והחסרונות של כל בחירה ולחשוב מה הכי טוב בשבילם בטווח הארוך. זה אפשרי שהם יושפעו מהדעות של אחרים, אבל בסופו של דבר ההחלטה היא שלהם. אם יקדישו זמן כדי להרהר במחשבותיהם וברגשותיהם, יעזור להם הדבר לבחור עם מי הם יכולים לחיות. החלטה זו עשויה להיות השפעה גדולה יותר ממה שהם מבינים, כך שזה שווה לקחת את הזמן כדי לקבל את זה נכון."
     },
     {
       "sign": "cancer",
@@ -45,8 +45,8 @@
       "friends": [
         "Gaya"
       ],
-      "text_en": "People around you may be looking for guidance or advice today, and you're likely to be happy to help. You've got a good sense of what others need to hear, and you're able to offer support in a way that feels genuine and comforting. At the same time, don't forget to take care of your own needs and prioritize your own well-being. It's okay to set boundaries and say no if you're feeling overwhelmed or drained. By finding a balance between giving and receiving, you can navigate the day with more ease and clarity.",
-      "text_he": "אנשים סביבך אולי מחפשים הדרכה או עצה היום, וסביר להניח שתשמח לעזור. יש לך תחושה טובה של מה שאחרים צריכים לשמוע, ואתה יכול להציע תמיכה באופן שמרגיש אמיתי ומנחם. באותו הזמן, אל תשכח לדאוג לצרכים שלך ולסדר את רווחתך. זה בסדר להציב גבולות ולהגיד לא אם אתה מרגיש המום או סחוט. אם תמצא איזון בין נתינה וקבלה, תוכל לנווט את היום ביתר קלות ובהירות."
+      "text_en": "People around you may be acting a bit strangely today, but try not to let it get to you. You've got your own things to focus on and your own priorities to consider. It's a good day to take care of some tasks you've been putting off, like cleaning or organizing your space. Getting these chores out of the way can help you feel more grounded and in control. By evening, things should settle down and you can relax and unwind.",
+      "text_he": "אנשים סביבך אולי מתנהגים קצת מוזר היום, אבל נסה לא לתת לזה להשפיע עליך. יש לך דברים משלך להתמקד בהם ואת סדר העדיפויות שלך לשקול. זה יום טוב לטפל בכמה משימות שאתה דוחה, כמו לנקות או לארגן את המרחב שלך. קבלת מטלות אלה מהדרך יכולה לעזור לך להרגיש יותר מקורקע ובשליטה. עד הערב, דברים צריכים להתיישב ואתה יכול להירגע ולהירגע."
     },
     {
       "sign": "virgo",
@@ -56,8 +56,8 @@
       "friends": [
         "Rotem"
       ],
-      "text_en": "Virgo, today you might feel like taking a step back to think about your priorities and what's really important to you. You've been busy lately and it's a good idea to slow down and reflect on what you want to achieve. This could be a good time to make some adjustments to your daily routine or habits to help you stay focused on your goals. You're likely to be more productive and efficient when you have a clear sense of direction. By making a few small changes, you can set yourself up for success in the days ahead.",
-      "text_he": "מזל בתולה, היום אתה עלול להרגיש כמו לקחת צעד אחורה לחשוב על סדר העדיפויות שלך ומה באמת חשוב לך. היית עסוק לאחרונה וזה רעיון טוב להאט ולחשוב על מה שאתה רוצה להשיג. זה יכול להיות זמן טוב לעשות כמה שינויים בשגרה היומיומית שלך או להרגלים כדי לעזור לך להתמקד במטרות שלך. סביר להניח שתהיה מועיל ויעיל יותר כשיש לך חוש כיוון ברור. אם תעשה כמה שינויים קטנים, תוכל לארגן לעצמך הצלחה בימים שלפניך."
+      "text_en": "Virgo, today you might find yourself focusing on the little things that need to get done. You're likely to be in a practical mindset, which will help you tackle your to-do list with ease. It's a good day to take care of routine tasks and errands, and you may even find ways to make them more efficient. As you work through your tasks, try to take breaks and give yourself time to rest and recharge. Your attention to detail will serve you well in your daily activities.",
+      "text_he": "מזל בתולה, היום אולי תמצא את עצמך מתמקד בדברים הקטנים שצריך לעשות. סביר להניח שתהיה במצב רוח מעשי, מה שיעזור לך להתמודד עם רשימת המטלות שלך בקלות. זה יום טוב לטפל במשימות וסידורים שגרתיים, ואולי אפילו תמצא דרכים להפוך אותם ליעילים יותר. כאשר אתה עובד דרך המשימות שלך, נסה לקחת הפסקות ולתת לעצמך זמן לנוח ולטעון מחדש. תשומת הלב שלך לפרטים תשרת אותך היטב בפעילויות היומיומיות שלך."
     }
   ]
 }
