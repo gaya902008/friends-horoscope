@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:07+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:40+00:00",
   "model": "Helsinki-NLP/opus-mt-en-he",
   "cards": [
     {
@@ -11,8 +11,8 @@
       "friends": [
         "Hagar"
       ],
-      "text_en": "Things are likely to be pretty quiet for Aquarius today, which can be a welcome change of pace. You may find yourself with some extra time to think about your goals and what you want to achieve in the coming months. It's a good idea to take a step back and look at the big picture, thinking about what's working and what's not. You might also consider talking to someone you trust about your ideas and getting their input. This can help you clarify your thoughts and make a plan for moving forward.",
-      "text_he": "דברים צפויים להיות די שקטים לאקווריום היום, אשר יכול להיות שינוי מבורך של קצב. אתה עלול למצוא את עצמך עם קצת זמן נוסף לחשוב על המטרות שלך ומה אתה רוצה להשיג בחודשים הקרובים. זה רעיון טוב לקחת צעד אחורה ולהסתכל על התמונה הגדולה, לחשוב על מה שעובד ומה לא. אולי גם תשקלי לדבר עם מישהו שאת סומכת עליו בנוגע לרעיונות שלך ולקבל את תשומת הלב שלו. הדבר יכול לעזור לך להבהיר את מחשבותיך ולהכין תוכנית להתקדם הלאה."
+      "text_en": "For people born under Aquarius, today may be a good time to focus on the tasks at hand and try to stay organized. You might find that you're able to get a lot done if you can just stay on track and avoid distractions. It's also possible that you'll be thinking about your long-term goals and how to make progress towards them. You may need to make some adjustments to your plans, but that's okay - it's all part of the process. By being flexible and adaptable, you can make the most of the opportunities that come your way.",
+      "text_he": "עבור אנשים שנולדו תחת אקווריוס, היום יכול להיות זמן טוב להתמקד במשימות שלפנינו ולנסות להישאר מאורגנים. אתה עלול לגלות שאתה מסוגל לעשות הרבה אם אתה יכול פשוט להישאר על המסלול ולהימנע מהסחות דעת. זה גם אפשרי שתחשוב על המטרות לטווח הארוך שלך ואיך להתקדם לעברם. אולי תצטרך לעשות כמה שינויים בתוכניות שלך, אבל זה בסדר, זה הכל חלק מהתהליך. אם תהיה גמיש וסתגלן, תוכל להפיק את המיטב מהזדמנויותיך."
     },
     {
       "sign": "taurus",
@@ -23,8 +23,8 @@
         "Nofar",
         "Topaz"
       ],
-      "text_en": "Things may feel a bit uncertain today, but that's okay. You're likely to be thinking about your long-term goals and what you want to achieve. It's a good time to take a step back and look at the bigger picture, considering what's working for you and what's not. You might need to make some adjustments to get back on track, but that's a normal part of the process. By being patient and flexible, you can make progress and move closer to your goals.",
-      "text_he": "דברים אולי מרגישים קצת לא בטוחים היום, אבל זה בסדר. סביר להניח שאתה חושב על המטרות לטווח הארוך שלך ומה שאתה רוצה להשיג. זה זמן טוב לקחת צעד אחורה ולהסתכל על התמונה הגדולה, בהתחשב במה שעובד בשבילך ומה לא. אולי תצטרך לעשות כמה התאמות כדי לחזור למסלול, אבל זה חלק נורמלי מהתהליך. אם תהיה סבלני וגמיש תוכל להתקדם ולהתקרב למטרותיך."
+      "text_en": "Today is a good day to focus on practical tasks and get some work done. You're likely to be in a productive mood and can make some real progress on your goals. It's also a good time to think about your finances and make some smart decisions about how to manage your money. You might need to make some adjustments to your budget, but it's worth taking the time to get things sorted out. By being responsible and sensible, you can set yourself up for long-term success.",
+      "text_he": "היום הוא יום טוב להתמקד במשימות מעשיות ולעשות קצת עבודה. אתה צפוי להיות במצב רוח פרודוקטיבי ויכול לעשות קצת התקדמות אמיתית על המטרות שלך. זה גם זמן טוב לחשוב על הכספים שלך ולקבל כמה החלטות חכמות על איך לנהל את הכסף שלך. אולי אתה צריך לעשות כמה שינויים לתקציב שלך, אבל זה שווה לקחת את הזמן כדי לקבל את הדברים מסודרים. על ידי להיות אחראי והגיוני, אתה יכול להגדיר את עצמך להצלחה לטווח ארוך."
     },
     {
       "sign": "gemini",
@@ -34,8 +34,8 @@
       "friends": [
         "Tal"
       ],
-      "text_en": "Geminis may find themselves in a busy and social period, with many invitations and opportunities to connect with others. This can be a great time to meet new people and make new friends, but it's also important to prioritize rest and alone time. With so much going on, it's easy to get overwhelmed, so try to pace yourself and take things one step at a time. By being mindful of your own needs and limits, you can make the most of this active and engaging period. You may also discover new hobbies or interests that bring you joy and fulfillment.",
-      "text_he": "תאומים עלולים למצוא את עצמם בתקופה עמוסה וחברתית, עם הרבה הזמנות והזדמנויות להתחבר עם אחרים. זה יכול להיות זמן נהדר לפגוש אנשים חדשים ולהכיר חברים חדשים, אבל זה גם חשוב לתעדף מנוחה וזמן לבד. עם כל כך הרבה קורה, זה קל לקבל המום, כך מנסה להאט את עצמך ולקחת את הדברים צעד אחד בכל פעם. אם תקפיד על הצרכים והמגבלות שלך, תוכל להפיק את המרב מתקופה פעילה ומעניינת זו. כמו כן, תוכל למצוא תחביבים חדשים או תחומי עניין המעניקים לך שמחה וסיפוק."
+      "text_en": "For Geminis, today is a good day to focus on communication and learning. You may find yourself in a lot of conversations or needing to express your thoughts and ideas. Be careful not to get too scattered or overwhelmed by all the information coming your way. Take some time to think things through and prioritize what's most important to you. This will help you stay on track and make the most of the day's opportunities.",
+      "text_he": "עבור מזל תאומים, היום הוא יום טוב להתמקד בתקשורת ובלימוד. אתה עלול למצוא את עצמך בהרבה שיחות או צורך להביע את מחשבותיך ורעיונותיך. תיזהר לא להיות מפוזר מדי או המום מכל המידע שמגיע אליך. קח קצת זמן לחשוב על דברים ולסדר את מה שהכי חשוב לך. זה יעזור לך להישאר על המסלול ולהפיק את המיטב מהזדמנויות היום."
     },
     {
       "sign": "cancer",
@@ -45,8 +45,8 @@
       "friends": [
         "Gaya"
       ],
-      "text_en": "Cancer, today you may find yourself thinking about your home and family, and how you can make them feel more comfortable and secure. You might consider making some small changes around the house to create a cozier atmosphere. It's also a good time to reach out to loved ones and catch up on their lives. You've been busy lately, so taking a moment to focus on the people and things that matter most to you can be really helpful. This can be a calming and reassuring way to spend your day.",
-      "text_he": "סרטן, היום אתה עלול למצוא את עצמך חושב על הבית והמשפחה שלך, ואיך אתה יכול לגרום להם להרגיש יותר נוח ובטוח. כדאי שתשקול לערוך כמה שינויים קטנים בבית כדי ליצור אווירה נעימה יותר. זה גם זמן טוב ליצור קשר עם יקיריהם ולהדביק את הפער בחייהם. היית עסוק לאחרונה, אז לקחת רגע כדי להתמקד באנשים ודברים שחשובים לך ביותר יכולים להיות מאוד מועילים. זו יכולה להיות דרך מרגיעה ומרגיעה להעביר את יומך."
+      "text_en": "Cancer, today you may find yourself thinking about your home and family a lot. You might be considering making some changes or improvements to your living space. This could be a good time to tackle any projects you've been putting off, like organizing or decorating. You're likely to feel a strong connection to your roots and the people who are important to you. Your emotions may be running a bit deeper than usual, so be sure to take some time for yourself if you need it.",
+      "text_he": "סרטן, היום אתה עלול למצוא את עצמך חושב על הבית והמשפחה שלך הרבה. ייתכן שאתה שוקל לעשות כמה שינויים או שיפורים למרחב המגורים שלך. זה יכול להיות זמן טוב להתמודד עם כל פרויקט שאתה דוחה, כמו ארגון או עיצוב. סביר להניח שאתה מרגיש חיבור חזק לשורשים שלך והאנשים שחשובים לך. הרגשות שלך אולי קצת יותר עמוקים מהרגיל, אז אל תשכח לקחת קצת זמן לעצמך אם אתה צריך את זה."
     },
     {
       "sign": "virgo",
@@ -56,8 +56,8 @@
       "friends": [
         "Rotem"
       ],
-      "text_en": "Virgos may find themselves taking care of some last-minute tasks today, trying to wrap up loose ends before the holiday season gets underway. This could involve some extra work or running a few errands, but it will be worth it to have everything sorted out. Some Virgos may also be thinking about their long-term goals and how to make progress on them in the new year. It's a good time to reflect on what's working and what areas need improvement. By getting organized now, Virgos can set themselves up for a more relaxed and productive holiday season.",
-      "text_he": "מזל בתולה עשוי למצוא את עצמם מטפלים בכמה משימות של הרגע האחרון היום, מנסה לעטוף את הקצוות רופפים לפני עונת החגים מקבלת לדרך. זה יכול לכלול קצת עבודה נוספת או כמה סידורים, אבל זה יהיה שווה את זה כדי לקבל הכל מיינו. יש מזל בתולה שחושבים גם על מטרותיהם לטווח ארוך ועל התקדמותם בשנה החדשה. זה זמן טוב לחשוב על מה עובד ועל אילו אזורים זקוקים לשיפור. על ידי ארגון עכשיו, מזל בתולה יכול להגדיר את עצמם לעונת חג רגועה ופורה יותר."
+      "text_en": "For Virgo, today is a good day to focus on the tasks at hand and try to avoid getting sidetracked. You may find that your attention to detail is especially sharp, which can help you catch mistakes and make progress on your projects. It's also a good idea to take some time to organize your space and get your priorities in order. This will help you feel more grounded and in control as the day goes on. By staying focused and on track, you can make the most of the day's opportunities.",
+      "text_he": "עבור מזל בתולה, היום הוא יום טוב להתמקד במשימות שלפנינו ולנסות להימנע מהסחת דעת. ייתכן שתגלי שתשומת לבך לפרטים חדה במיוחד, מה שיכול לעזור לך לתפוס טעויות ולהתקדם בפרויקטים שלך. זה גם רעיון טוב לקחת קצת זמן לארגן את המרחב שלך ולסדר את סדר העדיפויות שלך. זה יעזור לך להרגיש יותר מקורקעת ובשליטה ככל שהיום ממשיך. אם תישאר ממוקד ועל המסלול, תוכל להפיק את המיטב מהזדמנויות היום."
     }
   ]
 }
