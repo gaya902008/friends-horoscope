@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T11:22+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:40+00:00",
   "model": "Helsinki-NLP/opus-mt-en-he",
   "cards": [
     {
@@ -11,8 +11,8 @@
       "friends": [
         "Hagar"
       ],
-      "text_en": "For Aquarius, the last day of the year is a good time to reflect on what's been accomplished and what's still to come. You may be thinking about how to make positive changes in your life and the lives of those around you. This is a natural part of who you are, and it's okay to take your time figuring things out. You might have some ideas brewing, but it's not necessary to have all the details worked out just yet. As the year comes to a close, focus on being kind to yourself and others.",
-      "text_he": "עבור אקווריוס, היום האחרון של השנה הוא זמן טוב לחשוב על מה שבוצע ומה עדיין עומד לקרות. ייתכן שאתה חושב כיצד לחולל שינויים חיוביים בחייך ובחייהם של הסובבים אותך. זה חלק טבעי ממי שאתה, וזה בסדר לקחת את הזמן שלך להבין דברים. אולי יש לך כמה רעיונות מתבשלים, אבל זה לא הכרחי יש את כל הפרטים הסתדרו עדיין. ככל שהשנה מגיעה לסיומה, התמקד בנחמדות כלפי עצמך ועם אחרים."
+      "text_en": "As the year comes to a close, Aquarius is likely to be thinking about the past and the future. Reflection on the events of the past year can be helpful in figuring out what to focus on in the coming year. It's a good time to consider what changes can be made to improve daily life and relationships. Some people may be looking to Aquarius for guidance or advice, so be prepared to offer a listening ear. The evening may be a good time to connect with others and celebrate the start of a new year.",
+      "text_he": "ככל שהשנה מתקרבת לסיומה, סביר להניח שאקווריום חושב על העבר ועל העתיד. הרהורים באירועי השנה האחרונה יכולים לעזור לנו להבין במה להתמקד בשנה הקרובה. זה זמן טוב לשקול אילו שינויים ניתן לחולל כדי לשפר את חיי היומיום ואת מערכות היחסים. יש המחפשים אקווריום כדי לקבל הדרכה או עצות, לכן היו מוכנים לתת אוזן קשבת. הערב עשוי להיות זמן טוב להתחבר עם אחרים ולחגוג את תחילתה של שנה חדשה."
     },
     {
       "sign": "taurus",
@@ -23,8 +23,8 @@
         "Nofar",
         "Topaz"
       ],
-      "text_en": "Today may bring a mix of tasks and activities that require your attention, from work and finances to personal relationships and hobbies. You might need to balance different priorities and make some adjustments to get everything done. It's a good idea to take a step back and look at the bigger picture to make sure you're focusing on what's most important. With a clear sense of direction, you can tackle your responsibilities and still have time for the things you enjoy. By staying organized and flexible, you can make the most of the day.",
-      "text_he": "כיום ניתן להביא תערובת של משימות ופעילויות הדורשות את תשומת לבך, מעבודה וכספים למערכות יחסים ותחביבים אישיים. ייתכן שתצטרך לאזן סדרי עדיפויות שונים ולעשות כמה שינויים כדי שהכל ייעשה. זה רעיון טוב לקחת צעד אחורה ולהסתכל על התמונה הגדולה כדי לוודא שאתה מתמקד במה שהכי חשוב. עם חוש כיוון ברור, אתה יכול להתמודד עם האחריות שלך ועדיין יש לך זמן לדברים שאתה נהנה. אם תישאר מאורגן וגמיש, תוכל להפיק את המיטב מהיום."
+      "text_en": "As the year comes to a close, Taurus is likely to be thinking about what they've accomplished and what they still want to achieve. They may be feeling a sense of satisfaction with their progress, but also a bit of restlessness about the future. It's a good time to take stock of their priorities and make some plans for the coming year. Taurus tends to be practical and down-to-earth, so they'll probably focus on making realistic goals that they can work towards. By taking a thoughtful and measured approach, they can set themselves up for success in the year ahead.",
+      "text_he": "ככל שהשנה מגיעה לסיומה, מזל שור כנראה חושב על מה שהם השיגו ועל מה שהם עדיין רוצים להשיג. הם אולי מרגישים סיפוק עם ההתקדמות שלהם, אבל גם קצת חוסר מנוחה לגבי העתיד. זה זמן טוב לקחת את סדר העדיפויות שלהם ולעשות כמה תוכניות לשנה הקרובה. מזל שור נוטה להיות מעשי ולמטה אל הארץ, אז הם כנראה יתמקדו בהשגת מטרות מציאותיות שהם יכולים לעבוד לקראתם. אם הם נוקטים גישה מתחשבת ומדודת, הם יכולים להתייצב לקראת הצלחה בשנה שלפניהם."
     },
     {
       "sign": "gemini",
@@ -34,8 +34,8 @@
       "friends": [
         "Tal"
       ],
-      "text_en": "For Geminis, the last day of the year is a good time to reflect on what's been accomplished and what's still on the to-do list. It's also a chance to think about how to make the most of the coming year. Some Geminis may be feeling a bit restless, eager to move on to new projects and experiences. Taking a few moments to organize thoughts and priorities can help clarify what's next. As the year comes to a close, Geminis can look forward to a fresh start and new opportunities.",
-      "text_he": "עבור מזל תאומים, היום האחרון של השנה הוא זמן טוב לחשוב על מה שבוצע ומה עדיין ברשימת המטלות. זו גם הזדמנות לחשוב איך להפיק את המיטב מהשנה הקרובה. יש בני מזל תאומים המרגישים קצת חסרי מנוחה, להוטים לעבור לפרויקטים וחוויות חדשים. לוקח כמה רגעים לארגן מחשבות ועדיפויות יכול לעזור להבהיר מה הלאה. ככל שהשנה תסתיים, מזל תאומים יכול לצפות להתחלה חדשה והזדמנויות חדשות."
+      "text_en": "As the year comes to a close, Geminis may be thinking about what they've accomplished and what they still want to do. It's a good time to reflect on the past year and think about what changes you want to make in the coming year. You might be feeling a bit restless, eager to start something new or take on a fresh challenge. This energy can be useful for making plans and setting goals, so try to harness it and make the most of it. Your mind is likely to be active and curious, so find ways to engage yourself and stay interested.",
+      "text_he": "ככל שהשנה מגיעה לסיומה, מזל תאומים אולי חושבים על מה שהם השיגו ועל מה שהם עדיין רוצים לעשות. זה זמן טוב להרהר בשנה האחרונה ולחשוב על השינויים שאתם רוצים לעשות בשנה הקרובה. אולי אתה מרגיש קצת חסר מנוחה, להוט להתחיל משהו חדש או לקחת על עצמך אתגר חדש. אנרגיה זו יכולה להיות שימושית ליצירת תוכניות ומטרות, לכן נסה לרתום אותה ולהפיק ממנה את המירב. סביר להניח שהמוח שלך פעיל וסקרן, אז תמצא דרכים להעסיק את עצמך ולהישאר מעוניין."
     },
     {
       "sign": "cancer",
@@ -45,8 +45,8 @@
       "friends": [
         "Gaya"
       ],
-      "text_en": "Cancer, the last day of the year is a good time to reflect on what's been working for you and what hasn't. You may be thinking about your relationships and how they've evolved over the past year. Some of you may be feeling a sense of closure or completion, while others may be looking forward to new beginnings. Either way, take some time to think about what you want to bring with you into the new year and what you're ready to leave behind. This can help you start the new year feeling more focused and grounded.",
-      "text_he": "סרטן, היום האחרון של השנה הוא זמן טוב לחשוב על מה עובד בשבילך ומה לא. ייתכן שאתה חושב על מערכות היחסים שלך ואיך הם התפתחו במהלך השנה האחרונה. חלקכם אולי מרגישים תחושה של סגירת מעגל או סיום, בעוד שאחרים אולי מצפים להתחלות חדשות. כך או כך, קח קצת זמן לחשוב על מה שאתה רוצה להביא איתך לתוך השנה החדשה ומה אתה מוכן להשאיר מאחור. זה יכול לעזור לך להתחיל את השנה החדשה בלהרגיש יותר ממוקדת ומקורקעת."
+      "text_en": "As the year comes to a close, Cancers are likely to be feeling reflective and a bit sentimental. This is a good time to think about what you've accomplished and what you're looking forward to in the coming year. You may be spending time with family and friends, which is a great way to celebrate the holiday. It's also a good idea to take some time for yourself to relax and recharge. The new year is just around the corner, and a little rest will help you be ready for whatever it brings.",
+      "text_he": "ככל שהשנה מתקרבת לסיומה, סביר להניח שסרטן ירגיש השתקפותי וקצת סנטימנטלי. זה זמן טוב לחשוב על מה שהשגת ועל מה שאתה מצפה לו בשנה הקרובה. ייתכן שאתה מבלה זמן עם משפחה וחברים, וזו דרך נהדרת לחגוג את החג. זה גם רעיון טוב לקחת קצת זמן לעצמך להירגע ולטעון מחדש. השנה החדשה היא ממש מעבר לפינה, ומנוחה קטנה תעזור לך להיות מוכן לכל מה שזה מביא."
     },
     {
       "sign": "virgo",
@@ -56,8 +56,8 @@
       "friends": [
         "Rotem"
       ],
-      "text_en": "As the year comes to a close, Virgos are likely to be thinking about what they've accomplished and what they still want to achieve. It's a good time to reflect on the past year and make some plans for the future. You may be feeling a bit more serious or introspective than usual, which is okay - it's a natural part of the process. Take some time to think about what you're grateful for and what you're looking forward to. This quiet time can help you prepare for the new year ahead.",
-      "text_he": "ככל שהשנה מגיעה לסיומה, מזל בתולה כנראה חושבים על מה שהם השיגו ועל מה שהם עדיין רוצים להשיג. זה זמן טוב להרהר בשנה האחרונה ולעשות תוכניות לעתיד. ייתכן שאתה מרגיש קצת יותר רציני או מופרך מהרגיל, וזה בסדר - זה חלק טבעי של התהליך. קחי קצת זמן לחשוב על מה שאת אסירת תודה עליו ועל מה שאת מצפה לו. זמן שקט זה יכול לעזור לך להתכונן לשנה החדשה שלפניך."
+      "text_en": "As the year comes to a close, Virgos are likely to be thinking about what they've accomplished and what they still want to achieve. This is a good time to reflect on the past year and make some plans for the future. You may be feeling a bit more serious or introspective than usual, which is okay - it's a natural response to the changing of the calendar. Take some time to think about what you want to focus on in the coming year and make a few quiet resolutions to yourself. You don't have to make big changes, just small adjustments to help you move forward.",
+      "text_he": "ככל שהשנה מגיעה לסיומה, מזל בתולה כנראה חושבים על מה שהם השיגו ועל מה שהם עדיין רוצים להשיג. זה זמן טוב להרהר בשנה האחרונה ולעשות תוכניות לעתיד. אולי אתם מרגישים קצת יותר רציניים או מופקדים מהרגיל, וזה בסדר, זו תגובה טבעית לשינוי לוח השנה. קח קצת זמן לחשוב על מה שאתה רוצה להתמקד בשנה הקרובה ולעשות כמה החלטות שקטות לעצמך. אתה לא צריך לעשות שינויים גדולים, רק שינויים קטנים כדי לעזור לך להתקדם."
     }
   ]
 }
